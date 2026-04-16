@@ -1,3 +1,4 @@
 Soy info_b1
 
-modifico desde GitHub. Local no lo sabe
+modifico desde master y GH SI lo sabe
+modifico desde GitHub. Local SI lo sabe
